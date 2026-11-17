@@ -72,6 +72,12 @@ Over the door of a stable at the Tōshō-gū shrine in Nikkō, three monkeys cov
 - **Hear no evil.** It keeps no verdict on anyone's character, only your relation to them.
 - **Speak no evil.** Nothing it knows about other people leaves AIpse, and the journal is never quoted.
 
+## Verify before memory
+
+A sentence a model read from a conversation is not yet a fact. Before AIpse keeps something as a fact, it checks it against where it came from: the words must really be there, and every detail it adds (a date, a person) must be carried by those words. A date the words do not give is left empty, never guessed. What it keeps, it keeps with a pointer to where it read it, so it can be checked again later. When a check fails, the thing is not kept; when a new fact contradicts an old one, AIpse asks instead of overwriting.
+
+This sits next to "AIpse proposes, you confirm". Confirming is about how something felt to you; verifying is about whether it happened as written.
+
 ## Local first
 
 Feelings about moments with real people are the most private data in the whole system. They stay on your own machine. A local model can do the thinking. If you choose a model elsewhere, that is a choice you make knowingly, not a default.
