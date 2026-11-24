@@ -92,6 +92,8 @@ The first version had the parts. Using it showed what a real memory does that th
 
 **Before a big decision, a mirror.** How you felt and slept around similar turns before, how you sleep now, and which of your values are in play, in your own words. Never advice. The choice is yours.
 
+**Not every part thinks at the same temperature.** A language model picks each next word with some room for chance, and that room is called its temperature: cold, it takes the most likely word and gives the same answer to the same question; warm, it spreads out, more surprising and more often wrong. A brain is not uniform either: recalling a fact is narrow, dreaming is loose. So remembering and judging run cold, because a feeling read one way today should be read the same way tomorrow, and a conscience that holds a message one day and lets the same one through the next is only noise. Proposing runs warmer, because a suggestion that comes back word for word every week stops being read, and the night is where things get recombined.
+
 ## What it should not take
 
 Theory of mind has a second half: what others know or believe about you, and who was told what. A brain does it all day. AIpse should not. It would be the most sensitive data there is, about people who never agreed to it.
