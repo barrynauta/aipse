@@ -18,6 +18,8 @@ A second brain of markdown files is good at *idem*. A search engine finds any fa
 
 AIpse adds that layer.
 
+![AIpse drawn as a brain: what comes in on the left, the parts inside the brain, what it says to you on the right, and your answers looping back](docs/brain.svg)
+
 ## The brain as a map
 
 Most of the parts of a personal AI setup already exist somewhere: a place for knowledge, a memory of what happened when, a chat bot, scheduled jobs. They usually grow one by one, without a plan to make them one system. AIpse gives them one body, using the brain as the map.

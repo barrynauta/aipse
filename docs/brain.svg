@@ -1,0 +1,115 @@
+<svg viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">AIpse drawn as a brain</title>
+  <desc id="d">A side view of a brain. What comes in is on the left and enters through the thalamus. The regions inside the brain each hold one part of AIpse. What it says to you goes out on the right. Your answers loop back in underneath.</desc>
+  <style>
+    .bg { fill: #f3f5f8; }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1d2433; }
+    .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; letter-spacing: .06em; fill: #5b6577; }
+    .ttl { font-family: Georgia, "Times New Roman", serif; font-size: 17px; font-weight: 600; }
+    .sub { font-size: 12.5px; fill: #5b6577; }
+    .tissue { fill: #e6eaf1; stroke: #aab4c5; stroke-width: 2; }
+    .gyrus { fill: none; stroke: #aab4c5; stroke-width: 1.2; opacity: .55; }
+    .region { fill: #dfe3f3; stroke: #3b4a8f; stroke-width: 1.4; }
+    .inner { fill: #ffffff; stroke: #3b4a8f; stroke-width: 1.2; }
+    .chip { fill: #ffffff; stroke: #c9d0dc; stroke-width: 1.2; }
+    .nerve { fill: none; stroke: #3b4a8f; stroke-width: 2.4; opacity: .7; }
+    .loop { fill: none; stroke: #5b6577; stroke-width: 1.6; stroke-dasharray: 6 5; }
+    .head { fill: #3b4a8f; opacity: .8; }
+    .head-m { fill: #5b6577; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker>
+    <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head-m" d="M0,0 L10,5 L0,10 z"/></marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="700" rx="10"/>
+
+  <!-- what comes in -->
+  <text class="lbl" x="30" y="78">WHAT COMES IN</text>
+  <rect class="chip" x="30" y="92" width="200" height="40" rx="6"/><text x="44" y="117" font-size="13.5">Chats and mail (your lines)</text>
+  <rect class="chip" x="30" y="140" width="200" height="40" rx="6"/><text x="44" y="165" font-size="13.5">AI sessions</text>
+  <rect class="chip" x="30" y="188" width="200" height="40" rx="6"/><text x="44" y="213" font-size="13.5">Calendar</text>
+  <rect class="chip" x="30" y="236" width="200" height="40" rx="6"/><text x="44" y="261" font-size="13.5">Photos: where, with whom</text>
+  <rect class="chip" x="30" y="284" width="200" height="40" rx="6"/><text x="44" y="309" font-size="13.5">Location history</text>
+  <rect class="chip" x="30" y="332" width="200" height="40" rx="6"/><text x="44" y="357" font-size="13.5">Training log</text>
+  <rect class="chip" x="30" y="380" width="200" height="40" rx="6"/><text x="44" y="405" font-size="13.5">Watch and ring: the body</text>
+  <rect class="chip" x="30" y="428" width="200" height="40" rx="6"/><text x="44" y="453" font-size="13.5">Contact (counts only)</text>
+  <rect class="chip" x="30" y="488" width="200" height="52" rx="6" stroke-dasharray="4 3"/>
+  <text x="44" y="510" font-size="13.5" font-weight="600">Your answers</text>
+  <text class="sub" x="44" y="528">the strongest signal</text>
+  <text class="lbl" x="246" y="286">AFFERENT</text>
+
+  <!-- the brain: stem, cerebellum, cerebrum -->
+  <path class="tissue" d="M690,455 C700,500 702,560 706,640 L748,640 C744,560 746,505 752,452 Z"/>
+  <path class="tissue" d="M735,452 C760,500 860,515 900,470 C925,440 905,405 870,400 C830,395 760,410 735,452 Z"/>
+  <path class="tissue" d="M372,338 C330,262 360,158 462,118 C548,84 690,78 782,118 C862,152 912,232 897,314 C887,374 852,414 800,428 C770,470 708,482 656,458 C614,474 562,474 520,454 C468,460 418,444 392,412 C362,396 356,366 372,338 Z"/>
+  <path class="gyrus" d="M520,108 C540,150 520,185 560,200 M640,92 C630,130 660,160 640,185 M760,115 C740,150 770,175 800,180 M860,200 C830,215 840,250 880,260 M470,440 C480,410 520,405 540,425 M600,455 C600,430 630,420 650,440 M770,465 C800,455 840,458 880,468 M760,490 C800,482 850,486 890,492"/>
+
+  <path class="nerve" d="M232,300 C300,290 330,250 400,250 C470,250 520,232 588,222" marker-end="url(#ah)"/>
+  <!-- regions -->
+  <rect class="region" x="560" y="112" width="210" height="58" rx="8"/>
+  <text class="ttl" x="574" y="137">Cortex</text><text class="sub" x="574" y="157">the knowledge base</text>
+
+  <rect class="region" x="410" y="140" width="140" height="56" rx="8"/>
+  <text class="ttl" x="422" y="164">Prefrontal</text><text class="sub" x="422" y="184">the conscience</text>
+
+  <rect class="region" x="384" y="204" width="164" height="80" rx="8"/>
+  <text class="ttl" x="396" y="228">Default mode</text>
+  <text class="sub" x="396" y="247">who you are, beliefs,</text>
+  <text class="sub" x="396" y="263">a reading of you,</text>
+  <text class="sub" x="396" y="278">checked line by line</text>
+
+  <rect class="region" x="380" y="292" width="166" height="70" rx="8"/>
+  <text class="ttl" x="392" y="316">Frontal pole</text>
+  <text class="sub" x="392" y="335">promises, cues,</text>
+  <text class="sub" x="392" y="351">birthdays</text>
+
+  <rect class="region" x="588" y="190" width="132" height="40" rx="8"/>
+  <text class="ttl" x="600" y="216" font-size="15.5">Thalamus</text>
+
+  <rect class="region" x="742" y="190" width="132" height="58" rx="8"/>
+  <text class="ttl" x="754" y="214">Insula</text><text class="sub" x="754" y="234">the body</text>
+
+  <rect class="region" x="742" y="262" width="138" height="62" rx="8"/>
+  <text class="ttl" x="754" y="286">Hippocampus</text><text class="sub" x="754" y="306">episodes, chapters</text>
+
+  <rect class="region" x="742" y="334" width="124" height="58" rx="8"/>
+  <text class="ttl" x="754" y="358" font-size="15.5">Plasticity</text><text class="sub" x="754" y="378">small steps, goals</text>
+
+  <rect class="region" x="556" y="244" width="174" height="186" rx="10"/>
+  <text class="ttl" x="570" y="268">Limbic system</text>
+  <text class="sub" x="570" y="287">moments, people, mood</text>
+  <rect class="inner" x="566" y="298" width="154" height="58" rx="7"/>
+  <text x="578" y="321" font-size="13.5" font-weight="600">Contact over time</text>
+  <text class="sub" x="578" y="340">counts, never words</text>
+  <rect class="inner" x="566" y="364" width="154" height="58" rx="7"/>
+  <text x="578" y="387" font-size="13.5" font-weight="600">What they told you</text>
+  <text class="sub" x="578" y="406">kept briefly</text>
+
+  <text class="ttl" x="780" y="455" font-size="15.5">Cerebellum</text>
+  <text class="sub" x="780" y="474">guesses your replies,</text>
+  <text class="sub" x="780" y="489">learns from misses</text>
+
+  <text class="ttl" x="764" y="560" font-size="15.5">Brainstem</text>
+  <text class="sub" x="764" y="579">runs by itself: the night pass,</text>
+  <text class="sub" x="764" y="594">the schedules, a pause switch</text>
+
+  <!-- what it says -->
+  <path class="nerve" d="M900,300 C930,300 940,250 968,232" marker-end="url(#ah)"/>
+  <text class="lbl" x="904" y="332">EFFERENT</text>
+  <text class="lbl" x="970" y="78">WHAT IT SAYS · TO YOU ONLY</text>
+  <rect class="chip" x="970" y="92" width="200" height="76" rx="6"/>
+  <text x="984" y="116" font-size="13.5" font-weight="600">Evening digest</text>
+  <text class="sub" x="984" y="135">a few questions; your</text>
+  <text class="sub" x="984" y="150">yes, no or own words</text>
+  <rect class="chip" x="970" y="176" width="200" height="58" rx="6"/>
+  <text x="984" y="199" font-size="13.5">Morning greeting</text><text class="sub" x="984" y="217">open questions, by voice</text>
+  <rect class="chip" x="970" y="242" width="200" height="58" rx="6"/>
+  <text x="984" y="265" font-size="13.5">Brief when someone</text><text x="984" y="282" font-size="13.5">comes up</text>
+  <rect class="chip" x="970" y="308" width="200" height="40" rx="6"/><text x="984" y="333" font-size="13.5">Monthly values mirror</text>
+  <rect class="chip" x="970" y="356" width="200" height="58" rx="6"/>
+  <text x="984" y="379" font-size="13.5">Held messages</text><text class="sub" x="984" y="397">the conscience asks first</text>
+
+  <!-- your answers come back -->
+  <path class="loop" d="M1070,420 C1070,520 1000,660 860,664 L170,664 C120,664 120,600 130,548" marker-end="url(#am)"/>
+  <text class="lbl" x="420" y="652">YOU ANSWER, IT LEARNS · PROPOSE AND CONFIRM</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTphMjg1MmM5NC04NzAxLTQ4ZjktOWQ4Ni1jMDFmZDNhMTkxNDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCg4EIgww1/PzpZnixUcVNYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3ZGIzZmFhMS1jNjA0LTQ4YjEtYmQ1ZS0zYzA2OWZkNDkwNzFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorlZCXig6OzrcqkWTmxTpMAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggyjwasGX+q9FbiVwqwVe3W9kogn6LtXu7efnzzGa5qMikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaItGL3XPZLJ81mhvsZEU8lgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGuV5b+ZwwmR9t/8l5huUV/0z/m9OazvnL1qQsqyfCcLZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSDZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmEyODUyYzk0LTg3MDEtNDhmOS05ZDg2LWMwMWZkM2ExOTE0OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmEzM2NlMDRhLTAxODktNDQyOS1iMTVmLTAyY2U5NTUzMjY2MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDKPBqwZf6r0VuJXCrBV7db2SiCfou1e7t5+fPMZrmoyKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggQrwesDKayxAjM26DwtXTw6pPwD5CTi81V2b1/A+sGdeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggBA9tyULuQmZXur8vvKZ+qpMVTBB6x7sUBWCjf4rwaHd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGnmLTrAeCGCr9MN9cjJslxvBJ64QdMSpw3HSlTqBYFcW0mYCtNxjds9NcyV6024aR95OVsrWTxuRWU5t6F+PaE=</c2pa:manifest></metadata></svg>
