@@ -22,19 +22,23 @@ AIpse adds that layer.
 
 Most of the parts of a personal AI setup already exist somewhere: a place for knowledge, a memory of what happened when, a chat bot, scheduled jobs. They usually grow one by one, without a plan to make them one system. AIpse gives them one body, using the brain as the map.
 
-| Part | In the brain | In AIpse |
-|---|---|---|
-| Cortex | long-term knowledge | a knowledge base, the information source |
-| Hippocampus | what happened, when and where | a memory of events over time |
-| Limbic system | emotional weight, attachment | moments, the people in them, a mood |
-| Insula | feeling the body from the inside | a short daily summary of the body |
-| Prefrontal cortex | "not now" | a conscience built on your own values |
-| Broca's area | speech | one voice for everything AIpse says |
-| Thalamus | the relay station | where answers and signals come in |
-| Nerves | in and out | what AIpse reads, and what it says back to you |
-| Autonomic system | runs by itself | scheduled jobs, and a pause switch |
-| Sleep | what fades, what settles | a nightly pass |
-| Plasticity | rewiring by repetition | small steps, balanced over mind, spirit and body |
+| Part | In the brain | In AIpse | In my AIpse |
+|---|---|---|---|
+| [Cortex](docs/brain.md#cortex) | long-term knowledge | a knowledge base, the information source | built |
+| [Hippocampus](docs/brain.md#hippocampus) | what happened, when and where | a memory of events over time, in chapters | built |
+| [Limbic system](docs/brain.md#limbic-system) | emotional weight, attachment | moments, the people in them, a mood | built |
+| [Default mode network](docs/brain.md#default-mode-network) | thinking about yourself | who you are, beliefs, a reading of you that is put to the test | built |
+| [Insula](docs/brain.md#insula) | feeling the body from the inside | a short daily summary of the body | built |
+| [Prefrontal cortex](docs/brain.md#prefrontal-cortex) | "not now" | a conscience built on your own values | built |
+| [Frontal pole](docs/brain.md#frontal-pole) | remembering to do something later | promises, cues, birthdays | built |
+| [Broca's area](docs/brain.md#brocas-area) | speech | one voice for everything AIpse says | partly built |
+| [Thalamus](docs/brain.md#thalamus) | the relay station | where answers and signals come in | built |
+| [Nerves](docs/brain.md#nerves) | in and out | what AIpse reads, and what it says back to you | built, more sources over time |
+| [Autonomic system](docs/brain.md#autonomic-system) | runs by itself | scheduled jobs, and a pause switch | built |
+| [Sleep](docs/brain.md#sleep) | what fades, what settles | a nightly pass | built; checking notes against their source is next |
+| [Plasticity](docs/brain.md#plasticity) | rewiring by repetition | small steps, balanced over mind, spirit and body; goals | built |
+
+The last column is the state of my own AIpse, which runs privately. "Built" means it runs every day and has been used for weeks, not that it is finished.
 
 Each part is described in [the brain](docs/brain.md).
 
@@ -70,6 +74,7 @@ And the [philosophy](docs/philosophy.md) it borrows from, lightly: Ricoeur, Hume
 - Andrej Karpathy, [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). A knowledge base that an LLM maintains itself.
 - Garry Tan, [gbrain](https://github.com/garrytan/gbrain). A personal "brain" on the command line. AIpse is in a way the next step of that idea.
 - Zep, [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956) (2025). Why memory should know *when* something was true, not only *that* it was true.
+- Anthropic, [The components of agent memory](https://www.anthropic.com/engineering/components-of-agent-memory) (2026). Memory in four layers, and a night that corrects it.
 - Gloria Willcox, *The Feeling Wheel* (1982). The words AIpse uses for feelings.
 - Robert Maurer, *One Small Step Can Change Your Life: The Kaizen Way* (2004). Kaizen for one person instead of a factory.
 - Martin Conway and Christopher Pleydell-Pearce, "The construction of autobiographical memories in the self-memory system", *Psychological Review* 107 (2000). Lifetime periods above the moments: the chapters.

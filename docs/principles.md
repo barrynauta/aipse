@@ -64,6 +64,8 @@ AIpse talks about your relation to someone ("you felt frustrated after the call"
 
 The same rules apply to everyone, family included. Confirming, the mood correction and aging are the protection, not a list of exceptions.
 
+Some features do touch what other people said or did, and they stay on the same side of the line. What someone tells you about their own life (an exam, a move) is kept only briefly, in their exact words, to remind you to ask, and then deleted. How often you are in touch is counted, never read. When AIpse learns how you write to someone, it learns your half of the conversation; their lines only show what you were answering. In each case the subject is you and your relation, not them.
+
 ## Discretion: the three wise monkeys
 
 Over the door of a stable at the Tōshō-gū shrine in Nikkō, three monkeys cover their eyes, ears and mouth. The old Japanese meaning is to not dwell on what is wrong. In the West it often means the opposite: turning a blind eye. AIpse takes the old meaning, and only for other people. It is a name for its discretion, not a reason to look away: about your own plans, the conscience still speaks up.
