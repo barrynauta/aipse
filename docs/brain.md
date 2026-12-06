@@ -4,6 +4,71 @@ AIpse uses the brain as a map. Not because software is a brain, but because the 
 
 For each part: what it does in the brain, and what it means for AIpse.
 
+## The whole picture
+
+How the parts link. Signals come in on the left, through the thalamus, and what AIpse says goes out on the right. Your answers come back in as the strongest signal of all: AIpse proposes, you confirm. Dotted lines are what runs by itself.
+
+```mermaid
+flowchart LR
+    subgraph IN["Nerves in"]
+        W[Your words<br/>chats, mail, sessions]
+        A[Your answers]
+        C[Context<br/>photos, places, calendar]
+        S[Body sources]
+    end
+
+    TH[Thalamus<br/>routing]
+
+    subgraph MEM["Memory"]
+        CX[Cortex<br/>knowledge]
+        HC[Hippocampus<br/>episodes, chapters]
+    end
+
+    subgraph FEEL["Feeling"]
+        LB[Limbic system<br/>moments, people, mood]
+        IS[Insula<br/>the body]
+    end
+
+    DMN[Default mode network<br/>who you are, beliefs,<br/>a reading of you]
+    PFC[Prefrontal cortex<br/>conscience]
+    FP[Frontal pole<br/>promises, cues, birthdays]
+    PL[Plasticity<br/>small steps, goals]
+    BR[Broca's area<br/>voice]
+
+    subgraph OUT["Nerves out"]
+        O1[Evening digest]
+        O2[Morning greeting]
+        O3[Held messages]
+    end
+
+    AU[Autonomic system<br/>schedules, pause] -.-> TH
+    SL[Sleep<br/>the nightly pass] -.-> MEM
+    SL -.-> FEEL
+    SL -.-> DMN
+
+    IN --> TH
+    TH --> CX
+    TH --> HC
+    TH --> LB
+    TH --> IS
+    IS --> LB
+    HC <--> LB
+    CX --> LB
+    HC --> DMN
+    LB --> DMN
+    HC --> FP
+    LB --> PFC
+    DMN --> PFC
+    IS --> PL
+    LB --> PL
+    PFC --> BR
+    FP --> BR
+    LB --> BR
+    PL --> BR
+    BR --> OUT
+    OUT -.->|your answers| TH
+```
+
 ## Cortex
 
 **In the brain.** The outer layer. Long-term knowledge, language, facts, the things you know without remembering when you learned them.

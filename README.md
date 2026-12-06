@@ -40,7 +40,7 @@ Most of the parts of a personal AI setup already exist somewhere: a place for kn
 
 The last column is the state of my own AIpse, which runs privately. "Built" means it runs every day and has been used for weeks, not that it is finished.
 
-Each part is described in [the brain](docs/brain.md).
+Each part is described in [the brain](docs/brain.md), with [a picture of how they link](docs/brain.md#the-whole-picture).
 
 ## Principles
 
