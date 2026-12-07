@@ -66,7 +66,7 @@ Two more ideas complete it:
 - [Kaizen and the tomoe](docs/kaizen-and-the-tomoe.md): one small step a week, aimed at whichever of mind, spirit and body lags behind.
 - [Values](docs/values.md): a conscience built on values you write down yourself. Mine come from Bushido, read in a modern way.
 
-And the [philosophy](docs/philosophy.md) it borrows from, lightly: Ricoeur, Hume, Heraclitus, Seneca, Nietzsche, Aristotle, Descartes and Socrates.
+And the [philosophy](docs/philosophy.md) it borrows from, lightly: Ricoeur, Hume, the Ship of Theseus, Heraclitus, Kierkegaard, Seneca, Epictetus, Nietzsche, Aristotle, Bushido, Descartes, Socrates and ikigai.
 
 ## References
 

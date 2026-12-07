@@ -24,9 +24,19 @@ Every plank was replaced, and people still argued if it was the same ship. A kno
 
 You cannot step into the same river twice. A feeling about someone is true on the day you had it, not forever. So every feeling gets a date, and an old reading can sit next to a new one without one replacing the other. When AIpse brings back a moment from a year ago and asks how it looks now, your answer is written beside the old moment, never over it. Memory in the brain rewrites itself each time it is recalled. AIpse keeps both versions instead. The balance of the tomoe is also Heraclitus: the balance is the movement, not a state.
 
+## Søren Kierkegaard: backwards and forwards
+
+From his journals (1843): life can only be understood backwards, but it must be lived forwards. On the day itself you rarely know what a moment meant. Was it the start of a good period, or of a bad one? That is why AIpse brings old moments back, and why the monthly mirror looks back instead of ahead. The meaning comes later, so the later reading is kept next to the first one, not instead of it.
+
 ## Seneca: first movements
 
 Seneca wrote about "first movements": the flush of anger that comes before any decision. Even the wise person feels it. The difference is that he does not give it his assent. AIpse has a mood, it names it, and it never lets it decide anything.
+
+In *On Anger* he also gives the remedy: the greatest cure for anger is delay. That is the conscience holding back a sharp message sent late at night. It does not say no. It asks if you would send it tomorrow morning too.
+
+## Epictetus: what is up to you
+
+*Enchiridion* (around 125). The handbook opens with the line: some things are up to us, and some are not. Your own actions are. Other people, and what they think of you, are not. So the weekly kaizen step is always something you do, never something about someone else. A step that depends on another person is a wish, not a step.
 
 ## Friedrich Nietzsche: forgetting is healthy
 
@@ -35,6 +45,10 @@ Seneca wrote about "first movements": the flush of anger that comes before any d
 ## Aristotle: virtue is a habit
 
 *Nicomachean Ethics*. Virtue is a habit, not a rule. Software has no habits, only rules and a memory of how you acted. That is why the conscience only reminds you what you said you value. And it is why kaizen matters: the habits are yours to build, one small step at a time.
+
+## Bushido and Kanō Jigorō: a code from the mat
+
+Not every philosophy comes from a book about philosophy. My values come from the martial arts: the seven virtues of Bushido, read in a modern way, and Kanō's two maxims, the best use of energy and mutual benefit. They are what the conscience works with. See [values](values.md).
 
 ## René Descartes: I index, therefore I am
 
