@@ -10,7 +10,9 @@ The values are a short list you write yourself: a word, a name, and what it mean
 
 ## Mine: Bushido, read in a modern way
 
-I do judo and Brazilian jiu-jitsu, so my values come from the mat. Bushido, the way of the warrior, is usually told as seven virtues, as Nitobe Inazō described them in *Bushido: The Soul of Japan* (1900):
+![The characters 武士道, bushido, above the seven virtues in kanji: gi, yū, jin, rei, makoto, meiyo and chūgi](bushido.svg)
+
+I do martial arts, so my values come from the mat. Bushido, the way of the warrior, is usually told as seven virtues, as Nitobe Inazō described them in *Bushido: The Soul of Japan* (1900):
 
 | Virtue | Old meaning | A modern reading |
 |---|---|---|

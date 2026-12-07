@@ -16,7 +16,9 @@ The Ship of Theseus had every plank replaced, and people still argued if it was 
 
 ## Values from the mat
 
-I do judo and Brazilian jiu-jitsu. On the mat you learn quickly that strength without control is worth nothing. So when AIpse needed values for its conscience, I took the virtues of Bushido, read in a modern way. My own reading of them is private. Here I only describe the idea.
+I do martial arts. On the mat you learn quickly that strength without control is worth nothing. So when AIpse needed values for its conscience, I took the virtues of Bushido, read in a modern way. My own reading of them is private. Here I only describe the idea.
+
+<img src="tomoe.svg" alt="The tomoe: three drops swirling in a circle" width="72" align="right">
 
 The tomoe is also my own reading. Three drops, chasing each other in a circle: mind, spirit and body. None of them ever catches up. For me that is the point. You do not reach balance, you keep moving towards it.
 

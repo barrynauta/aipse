@@ -1,0 +1,26 @@
+<svg viewBox="0 0 840 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Bushido and its seven virtues</title>
+  <desc id="d">The characters 武士道, bushido, the way of the warrior, above the seven virtues: 義 gi, rectitude; 勇 yū, courage; 仁 jin, benevolence; 礼 rei, respect; 誠 makoto, honesty; 名誉 meiyo, honour; 忠義 chūgi, loyalty.</desc>
+  <style>
+    .bg { fill: #f7f4ee; }
+    .k { font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Noto Serif CJK JP", "Source Han Serif", serif; fill: #1f2a37; text-anchor: middle; }
+    .big { font-size: 84px; letter-spacing: 18px; }
+    .v { font-size: 46px; }
+    .r { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 17px; fill: #1f2a37; text-anchor: middle; }
+    .e { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #5b6573; text-anchor: middle; }
+    .rule { stroke: #9b2c2c; stroke-width: 2; }
+  </style>
+  <rect class="bg" width="840" height="300" rx="10"/>
+  <text class="k big" x="429" y="108">武士道</text>
+  <text class="e" x="420" y="138">the way of the warrior</text>
+  <line class="rule" x1="300" y1="156" x2="540" y2="156"/>
+  <g>
+    <text class="k v" x="80"  y="222">義</text><text class="r" x="80"  y="252">gi</text><text class="e" x="80"  y="272">rectitude</text>
+    <text class="k v" x="193" y="222">勇</text><text class="r" x="193" y="252">yū</text><text class="e" x="193" y="272">courage</text>
+    <text class="k v" x="306" y="222">仁</text><text class="r" x="306" y="252">jin</text><text class="e" x="306" y="272">benevolence</text>
+    <text class="k v" x="420" y="222">礼</text><text class="r" x="420" y="252">rei</text><text class="e" x="420" y="272">respect</text>
+    <text class="k v" x="534" y="222">誠</text><text class="r" x="534" y="252">makoto</text><text class="e" x="534" y="272">honesty</text>
+    <text class="k v" x="647" y="222">名誉</text><text class="r" x="647" y="252">meiyo</text><text class="e" x="647" y="272">honour</text>
+    <text class="k v" x="760" y="222">忠義</text><text class="r" x="760" y="252">chūgi</text><text class="e" x="760" y="272">loyalty</text>
+  </g>
+</svg>

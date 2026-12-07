@@ -1,0 +1,12 @@
+<svg viewBox="-95 -95 190 190" width="96" height="96" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Mitsudomoe</title>
+  <desc id="d">The tomoe: three drops swirling in a circle, each chasing the one in front of it. Mind, spirit and body.</desc>
+  <defs>
+    <path id="drop" d="M 0 -88 A 88 88 0 0 1 87.7 7.7 A 50 50 0 0 0 0 -26 A 31 31 0 0 1 0 -88 Z"/>
+  </defs>
+  <g fill="#1f2a37">
+    <use href="#drop"/>
+    <use href="#drop" transform="rotate(120)"/>
+    <use href="#drop" transform="rotate(240)"/>
+  </g>
+</svg>
