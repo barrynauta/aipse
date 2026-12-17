@@ -27,7 +27,7 @@ Most of the parts of a personal AI setup already exist somewhere: a place for kn
 | Part | In the brain | In AIpse | In my AIpse |
 |---|---|---|---|
 | [Cortex](docs/brain.md#cortex) | long-term knowledge | a knowledge base, the information source | built |
-| [Hippocampus](docs/brain.md#hippocampus) | what happened, when and where | a memory of events over time, in chapters | built |
+| [Hippocampus](docs/brain.md#hippocampus) | what happened, when and where | a memory of events over time, in chapters, with your story told | built |
 | [Limbic system](docs/brain.md#limbic-system) | emotional weight, attachment | moments, the people in them, a mood | built |
 | [Default mode network](docs/brain.md#default-mode-network) | thinking about yourself | who you are, beliefs, a reading of you that is put to the test | built |
 | [Insula](docs/brain.md#insula) | feeling the body from the inside | a short daily summary of the body | built |
@@ -39,8 +39,11 @@ Most of the parts of a personal AI setup already exist somewhere: a place for kn
 | [Autonomic system](docs/brain.md#autonomic-system) | runs by itself | scheduled jobs, and a pause switch | built |
 | [Sleep](docs/brain.md#sleep) | what fades, what settles | a nightly pass | built; checking notes against their source is next |
 | [Plasticity](docs/brain.md#plasticity) | rewiring by repetition | small steps, balanced over mind, spirit and body; goals | built |
+| [Motor cortex](docs/brain.md#motor-cortex) | movement learned by practice | what you practised, asked after training | built, new |
+| [Amygdala](docs/brain.md#amygdala) | what is costly | which kinds of day go with stress and a poor night | built, new |
+| [Mirror neurons](docs/brain.md#mirror-neurons) | simulating others | a rehearsal of a hard conversation, only when you ask | built, new |
 
-The last column is the state of my own AIpse, which runs privately. "Built" means it runs every day and has been used for weeks, not that it is finished.
+The last column is the state of my own AIpse, which runs privately. "Built" means it runs every day and has been used for weeks, not that it is finished. "Built, new" means it runs, but has not been used long enough to say whether it helps.
 
 Each part is described in [the brain](docs/brain.md).
 

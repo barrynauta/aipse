@@ -18,6 +18,8 @@ For each part: what it does in the brain, and what it means for AIpse.
 
 Above the moments sit the chapters of your life. The psychologist Martin Conway describes autobiographical memory in three levels: lifetime periods ("when I lived in that town", "the years in my first job"), general events, and specific moments. AIpse had only the moments. Chapters add the top level: periods you name yourself, with a start and an end, often overlapping (a job and a home life run side by side). They place a moment in its time ("that was still the years in the old job"), and when one closes, AIpse looks back on what it saw in it and asks you, once, what that time was for you.
 
+A chapter is more than its dates. So now and then, on a fixed weekday, AIpse asks one open question about an older chapter, the one it knows least about: what a normal day looked like, who mattered, what you would tell someone who was not there. You answer in your own words, short or long, by voice if you like, and "skip" is always fine. The answers are kept per chapter as you said them. Unlike the journal, they may be read back to you: they are your story, told on purpose.
+
 ## Limbic system
 
 **In the brain.** The emotional core. It gives memories weight, makes some things matter and others not, and carries attachment and fear.
@@ -115,6 +117,24 @@ Each source comes in through a plug-in, so the core stays the same for everyone:
 **In AIpse.** Kaizen, balanced by the tomoe. Once a week, one step too small to fail, aimed at whichever of mind, spirit and body lags. Once a month, a view of how the three moved. See [kaizen and the tomoe](kaizen-and-the-tomoe.md).
 
 Next to that, **goals**: a few things you work towards, in your words, with a status that is yours too (dropping one needs no excuse). AIpse gathers what it can see that relates to a goal and says how much that is, never a score, and says what it cannot see: a quiet line means "I did not see it", not "you did not do it". For a goal or a joy you mark, it may send an **invitation** when it has been quiet for longer than your own rhythm: the last time and what it was about, and a question. At most one a week, and "no more" stops it for good. No streaks, no guilt.
+
+## Motor cortex
+
+**In the brain.** Plans and carries out deliberate movement. Practice reshapes it until a technique runs by itself.
+
+**In AIpse.** What your body practises, in a sport or a craft. A training log says when you practised, never what you did. So after a session AIpse asks one question, at most twice a week: what did you work on, and how did it go? Your answer is kept as you said it. Asked, it tells how often you practise against your own usual rhythm, which things from your own list you named and when, which you never named, and how often an injury came up. Counts and dates, no advice and no steps: your body decides, not AIpse.
+
+## Amygdala
+
+**In the brain.** Marks what is threatening or costly, fast, before you know why.
+
+**In AIpse.** Slow instead of fast, and only afterwards. A ring or a watch measures stress during the day and recovery overnight. AIpse sets the kinds of meeting in your calendar against those days: is a day with a certain kind of meeting more often a high-stress day, or followed by a poor night? Only a clear difference is asked, as a question, with the numbers, at most every two weeks, and never about a person. It counts what the ring saw, never why. Never a live alert.
+
+## Mirror neurons
+
+**In the brain.** Fire when you watch someone act as if you acted yourself: part of how we simulate others.
+
+**In AIpse.** A rehearsal room, only when you ask. Before a hard conversation, the model plays your confirmed picture of the other person, and says first that it is your picture, not them. It stops when you say stop, and asks what you take from it. Only that is kept; nothing about them. When AIpse knows too little about someone, it does not play them. It never offers a rehearsal itself, and never plays someone who has died.
 
 ## What it took from the brain later
 
