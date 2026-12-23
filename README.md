@@ -1,5 +1,7 @@
 # AIpse
 
+[![License](https://img.shields.io/github/license/barrynauta/aipse)](LICENSE) [![Release](https://img.shields.io/github/v/release/barrynauta/aipse)](https://github.com/barrynauta/aipse/releases)
+
 *Pronounced "Ipse". The A is silent, like most AI.*
 
 ## What this is
